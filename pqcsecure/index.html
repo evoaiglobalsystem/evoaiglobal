@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PQC Secure: post-quantum readiness assessment | evoAI</title>
-<meta name="description" content="Upload your crypto inventory and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="description" content="Upload your crypto inventory, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <link rel="canonical" href="https://pqcsecure.evoaiglobal.ai/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f2a4f">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="evoAI">
 <meta property="og:url" content="https://pqcsecure.evoaiglobal.ai/">
 <meta property="og:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta property="og:description" content="Upload your crypto inventory and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta property="og:description" content="Upload your crypto inventory, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <meta property="og:image" content="https://pqcsecure.evoaiglobal.ai/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
 <meta name="twitter:site" content="@evoaiglobal">
 <meta name="twitter:creator" content="@evoaiglobal">
 <meta name="twitter:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta name="twitter:description" content="Upload your crypto inventory and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="twitter:description" content="Upload your crypto inventory, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <meta name="twitter:image" content="https://pqcsecure.evoaiglobal.ai/assets/og-image.png">
 <script type="application/ld+json">
 [
@@ -46,7 +46,7 @@
   "applicationCategory": "SecurityApplication",
   "operatingSystem": "Web",
   "url": "https://pqcsecure.evoaiglobal.ai/",
-  "description": "Upload your crypto inventory and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.",
+  "description": "Upload your crypto inventory, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.",
   "image": "https://pqcsecure.evoaiglobal.ai/assets/og-image.png",
   "publisher": {
    "@id": "https://www.evoaiglobal.ai/#organization"
@@ -57,7 +57,8 @@
    "Readiness assessment against a pinned, reviewed reference release",
    "Executive dashboard and PDF readiness report",
    "Run-to-run comparison and asset history",
-   "Evidence trail with sealed snapshots and audit log"
+   "Evidence trail with sealed snapshots and audit log",
+   "Client API for inventory push, assessment runs and results"
   ]
  }
 ]
@@ -120,8 +121,8 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <section style="background: #f6f8fb; border-bottom: 1px solid #e3e7ec">
 <div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 22px">
-<p class="lp-h" style="margin: 0 0 6px; font-size: 22px; font-weight: 700; line-height: 1.2; color: #0f2a4f">CSV or JSON inventory</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">One file with your assets and where they use cryptography. Templates for every layout are built in.</p>
+<p class="lp-h" style="margin: 0 0 6px; font-size: 22px; font-weight: 700; line-height: 1.2; color: #0f2a4f">CSV, JSON or API</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">One file with your assets and where they use cryptography, or pushed straight from your own tools over the API.</p>
 </div>
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 22px">
 <p class="lp-h" style="margin: 0 0 6px; font-size: 22px; font-weight: 700; line-height: 1.2; color: #0f2a4f">Pinned reference release</p>
@@ -148,7 +149,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">1</span>
 <h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Upload</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">One CSV or JSON file with your assets and their crypto uses. New assets are added, matching ones updated, and nothing else is touched.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">One CSV or JSON file with your assets and their crypto uses, or push it from your own tools over the API. New assets are added, matching ones updated, and nothing else is touched.</p>
 </li>
 <li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">2</span>
@@ -256,35 +257,82 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 </div>
 </section>
 
-<!-- security -->
-<section id="security" style="background: #0f2a4f; color: #ffffff">
+<!-- api -->
+<section id="api" style="background: #0f2a4f; color: #ffffff">
 <div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 1 1 380px; min-width: 0">
-<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9cc0ef">Security and access</p>
-<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12">Your inventory stays yours.</h2>
-<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #dbe4f1">A crypto inventory is sensitive. PQC Secure keeps each organisation's data in its own workspace and lets in only the people you invite.</p>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9cc0ef">For developers</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12">Automate your readiness checks.</h2>
+<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #dbe4f1">PQC Secure also works over a REST API. Keep your inventory current from the tools that already know your systems, start assessments on a schedule and pull the results into your own reporting.</p>
+<ul style="margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 15px; color: #dbe4f1">
+<li>· Push your inventory as JSON, preview the changes, then apply or discard them</li>
+<li>· List your assets and asset groups</li>
+<li>· Start a run on an upload, an asset group or all active assets</li>
+<li>· Fetch run status and results, stamped with the release number and checksum</li>
+</ul>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="https://pqcsecure.evoaiglobal.ai/signin" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 15px">Sign in</a>
-<a href="https://evoaiglobal.ai/#contact" style="color: #ffffff; font-weight: 600; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-size: 15px; border: 1px solid rgba(255,255,255,0.45)">Request access</a>
+<a href="https://evoaiglobal.ai/#demo" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 15px">Book a Demo</a>
+<a href="https://evoaiglobal.ai/#contact" style="color: #ffffff; font-weight: 600; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-size: 15px; border: 1px solid rgba(255,255,255,0.45)">Contact us</a>
 </div>
-<p style="margin: 18px 0 0; font-size: 14.5px; color: #c9d6ea">Already invited? <a href="https://pqcsecure.evoaiglobal.ai/signin" style="color: #ffffff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px">Sign in to your organisation →</a></p>
+</div>
+<div style="flex: 1.2 1 480px; min-width: 0">
+<pre aria-label="Example API requests and response" style="margin: 0; background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px 24px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; line-height: 1.6; color: #dce6f5; white-space: pre"><span style="color: #8fb3e6">POST</span> /api/v1/inventory/uploads?apply=true
+Authorization: Bearer pqcs_••••••••
+
+<span style="color: #8a9bb5">{ "assets": [ … ], "crypto_usages": [ … ] }</span>
+
+<span style="color: #8fb3e6">POST</span> /api/v1/runs
+<span style="color: #8a9bb5">{ "scope": "all", "include_drafts": false }</span>
+
+<span style="color: #8fb3e6">GET</span> /api/v1/runs/{id}/results
+<span style="color: #8fb3e6">200 OK</span>
+"run": { "release": <span style="color: #9be3a6">2</span>,
+         "reference_snapshot_sha256": <span style="color: #ffd38a">"…"</span>, … },
+"assets": [ { "asset_id": "HLP-API-01",
+              "group": <span style="color: #ff9b94">"Plan the move"</span>,
+              "pqc_priority": "High", … } ]</pre>
+<p style="margin: 10px 2px 0; font-size: 12.5px; color: #9fb3cf">Simplified example.</p>
+</div>
+</div>
+</section>
+
+<!-- security -->
+<section id="security" style="background: #f6f8fb; border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Security and access</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12; color: #0f2a4f">Your inventory stays yours.</h2>
+<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #5d6877">A crypto inventory is sensitive. PQC Secure keeps each organisation's data in its own workspace and lets in only the people you invite.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://pqcsecure.evoaiglobal.ai/signin" style="background: #0044d4; color: #ffffff; font-weight: 700; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 15px">Sign in</a>
+<a href="https://evoaiglobal.ai/#contact" style="color: #1f4f8f; background: #ffffff; font-weight: 600; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-size: 15px; border: 1px solid #1f4f8f">Request access</a>
+</div>
+<p style="margin: 18px 0 0; font-size: 14.5px; color: #5d6877">Already invited? <a href="https://pqcsecure.evoaiglobal.ai/signin" style="color: #1f4f8f; font-weight: 600; text-decoration: underline; text-underline-offset: 3px">Sign in to your organisation →</a></p>
 </div>
 <div style="flex: 1.2 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
-<div style="background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px">
-<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700">Invite-only workspaces</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #c9d6ea">evoAI sets up your organisation and invites its first Owner. Your Owner and Admins invite everyone else.</p>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">Invite-only workspaces</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">evoAI sets up your organisation and invites its first Owner. Your Owner and Admins invite everyone else.</p>
 </div>
-<div style="background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px">
-<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700">Separate by organisation</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #c9d6ea">Each client organisation has its own inventory, runs and reports. Members see only the organisations they belong to.</p>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">Separate by organisation</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Each client organisation has its own inventory, runs and reports. Members see only the organisations they belong to.</p>
 </div>
-<div style="background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px">
-<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700">No passwords to steal</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #c9d6ea">Sign in with Google, Microsoft or a one-time code sent to your email address.</p>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">No passwords to steal</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Sign in with Google, Microsoft or a one-time code sent to your email address.</p>
 </div>
-<div style="background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px">
-<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700">Roles and audit log</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #c9d6ea">Roles from Owner to Viewer decide who can upload, assess and export, and every change is recorded.</p>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">Roles and audit log</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Roles from Owner to Viewer decide who can upload, assess and export, and every change is recorded.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">API keys under your control</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Owners and Admins create keys per organisation with only the permissions needed. Each key is shown once, expires after a year by default and is limited to 60 calls a minute.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">Every key action logged</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Uploads and runs started over the API are recorded under the key's name, and a key can be revoked at any time, including by evoAI.</p>
 </div>
 </div>
 </div>
@@ -328,13 +376,14 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <li>Rules from the evoAI PQC Standards Manager</li>
 <li>US standards: NIST, NSA CNSA 2.0 and IETF</li>
 <li>Dashboard, PDF, Excel and JSON outputs</li>
+<li>Client API for inventory, runs and results</li>
 </ul>
 </div>
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
 <p style="margin: 0 0 12px; display: inline-block; font-size: 12px; font-weight: 700; color: #1f4f8f; background: #e8f0fb; padding: 3px 10px; border-radius: 999px">Not included</p>
 <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #3b4552">
 <li>No network or code scanning: nothing is discovered on your systems</li>
-<li>No client API yet</li>
+<li>PDF and Excel reports and run comparisons stay in the app, not the API</li>
 </ul>
 </div>
 </div>
