@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PQC Secure: post-quantum readiness assessment | evoAI</title>
-<meta name="description" content="Upload your crypto inventory or a CycloneDX CBOM from your scanner, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="description" content="Upload your crypto inventory or a scanner CBOM and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <link rel="canonical" href="https://pqcsecure.evoaiglobal.ai/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f2a4f">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="evoAI">
 <meta property="og:url" content="https://pqcsecure.evoaiglobal.ai/">
 <meta property="og:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta property="og:description" content="Upload your crypto inventory or a CycloneDX CBOM from your scanner, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta property="og:description" content="Upload your crypto inventory or a scanner CBOM and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <meta property="og:image" content="https://pqcsecure.evoaiglobal.ai/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
 <meta name="twitter:site" content="@evoaiglobal">
 <meta name="twitter:creator" content="@evoaiglobal">
 <meta name="twitter:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta name="twitter:description" content="Upload your crypto inventory or a CycloneDX CBOM from your scanner, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="twitter:description" content="Upload your crypto inventory or a scanner CBOM and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
 <meta name="twitter:image" content="https://pqcsecure.evoaiglobal.ai/assets/og-image.png">
 <script type="application/ld+json">
 [
@@ -46,7 +46,7 @@
   "applicationCategory": "SecurityApplication",
   "operatingSystem": "Web",
   "url": "https://pqcsecure.evoaiglobal.ai/",
-  "description": "Upload your crypto inventory or a CycloneDX CBOM from your scanner, or push it over the API, and see which of your cryptography is quantum-safe, what must move first and by when, with every finding cited to reviewed NIST, NSA and IETF rules.",
+  "description": "Upload your crypto inventory or a scanner CBOM and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.",
   "image": "https://pqcsecure.evoaiglobal.ai/assets/og-image.png",
   "publisher": {
    "@id": "https://www.evoaiglobal.ai/#organization"
@@ -59,7 +59,11 @@
    "Executive dashboard and PDF readiness report",
    "Run-to-run comparison, asset history and one-page board summary PDF",
    "Evidence trail with sealed snapshots and audit log",
-   "Client API for inventory push, assessment runs and results"
+   "Risk prioritisation with a 0-100 score per finding",
+   "Remediation planner with owners, fixes, evidence and progress tracking",
+   "Verification of past runs against sealed findings",
+   "Reference coverage with hints for unrecognised names",
+   "Client API for inventory, runs, results and the remediation plan"
   ]
  }
 ]
@@ -98,9 +102,9 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 40px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
 <div style="flex: 1 1 440px; min-width: 0">
 <p style="margin: 0 0 18px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #cfe0f5; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); padding: 6px 12px; border-radius: 999px">
-<span style="width: 8px; height: 8px; border-radius: 50%; background: #6fd08a"></span>Early access · evoAI PQC Secure</p>
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #6fd08a"></span>Now available · evoAI PQC Secure</p>
 <h1 class="lp-h lp-hero-title" style="margin: 0 0 20px; font-size: 54px; line-height: 1.06; font-weight: 700">Know which of your cryptography is quantum-safe.</h1>
-<p style="margin: 0 0 30px; font-size: 19px; line-height: 1.55; color: #dbe4f1; max-width: 560px">Upload your crypto inventory and get a readiness verdict for every asset, backed by cited NIST, NSA and IETF rules, plus a clear view of what to move first and by when.</p>
+<p style="margin: 0 0 30px; font-size: 19px; line-height: 1.55; color: #dbe4f1; max-width: 560px">Upload your crypto inventory or a scanner CBOM. Get a readiness verdict for every asset, backed by cited NIST, NSA and IETF rules, a risk-ranked list of what to fix first, and a remediation plan your teams can work through.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px">
 <a href="https://evoaiglobal.ai/#demo" style="background: #0044d4; color: #ffffff; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,0.25)">Book a Demo</a>
 <a href="https://pqcsecure.evoaiglobal.ai/signin" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px">Sign in</a>
@@ -111,7 +115,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <div style="flex: 1.2 1 520px; min-width: 0">
 <figure style="margin: 0; background: #ffffff; border-radius: 14px; padding: 10px; box-shadow: 0 24px 60px rgba(5, 18, 40, 0.45)">
 <div style="display: flex; gap: 6px; padding: 2px 4px 10px" aria-hidden="true"><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span></div>
-<img width="1400" height="722" decoding="async" src="assets/dashboard.jpg" alt="PQC Secure dashboard: readiness score, assets by outcome, Act now, Plan the move, Check and Ready counts, data at risk today, first deadline and the assets to act on first" style="width: 100%; height: auto; display: block; border-radius: 8px">
+<img width="1400" height="937" decoding="async" src="assets/dashboard.jpg" alt="PQC Secure dashboard: readiness score and reference coverage, Act now, Plan the move, Check and Ready counts, data at risk today, first deadline and the top tasks to fix first ranked by risk score" style="width: 100%; height: auto; display: block; border-radius: 8px">
 <figcaption style="font-size: 12px; color: #5d6877; padding: 10px 4px 2px">Dashboard of a sample inventory (fictional company).</figcaption>
 </figure>
 </div>
@@ -164,12 +168,12 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 </li>
 <li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">4</span>
-<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Act</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Results land in four groups, Act now, Plan the move, Check and Ready, with replacements, deadlines and the owning team.</p>
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Plan and fix</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Findings land in Act now, Plan the move, Check or Ready, get a risk score from 0 to 100 and become plan tasks with owners and dates. A task only counts as done once a later assessment confirms it.</p>
 </li>
 </ol>
 <figure style="margin: 44px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; background: #f6f8fb; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
-<img width="982" height="396" loading="lazy" decoding="async" src="assets/prerun-check.jpg" alt="Pre-run check: the assessment cannot start yet, 5 blocking gaps in 5 entries, with buttons to download the fix report in Excel or CSV" style="flex: 1.4 1 420px; min-width: 0; width: 100%; max-width: 640px; height: auto; display: block; border-radius: 10px; border: 1px solid #d5dbe3; box-shadow: 0 8px 22px rgba(15, 42, 79, 0.10)">
+<img width="1100" height="440" loading="lazy" decoding="async" src="assets/prerun-check.jpg" alt="Pre-run check: the assessment cannot start yet, 5 blocking gaps in 5 entries, with buttons to download the fix report in Excel or CSV" style="flex: 1.4 1 420px; min-width: 0; width: 100%; max-width: 640px; height: auto; display: block; border-radius: 10px; border: 1px solid #d5dbe3; box-shadow: 0 8px 22px rgba(15, 42, 79, 0.10)">
 <figcaption style="flex: 1 1 260px; min-width: 0">
 <p class="lp-h" style="margin: 0 0 6px; font-size: 19px; font-weight: 700; color: #0f2a4f">Partial data is welcome</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Your upload is stored even when it is incomplete. The check runs before each assessment and shows exactly what is missing, by entry or by attribute, so you can close the gaps at your own pace.</p>
@@ -187,7 +191,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
 <h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Executive dashboard</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Readiness share, assets by outcome, data at risk today, the first deadline and the assets to act on first, for the whole organisation or one asset group.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Readiness share, assets by outcome, data at risk today, the first deadline and the Top 10 to fix first, for the whole organisation or one asset group.</p>
 </div>
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6M8 13h8M8 17h5"></path></svg>
@@ -207,13 +211,52 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
 <h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Evidence trail</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Every finding names the rules that produced it and what to move to. Each run keeps a sealed snapshot of its data, every uploaded file is kept as it arrived, and changes and actions are logged.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Every finding names the rules that produced it and what to move to. Each run seals its data and its findings, every uploaded file is kept as it arrived, and changes and actions are logged.</p>
 </div>
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M8 9h6M8 12h6M8 15h3"></path></svg>
 <h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Bring your scanner output</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Import CycloneDX CBOM files (1.6 and 1.7, JSON) from your crypto scanners, in the app or over the API. Anything the reference does not recognise is shown as such, never counted as safe.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Import CycloneDX CBOM files (1.6 and 1.7, JSON) from your crypto scanners, in the app or over the API. Re-importing the same scan updates the same entries.</p>
 </div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Risk prioritisation</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Every finding gets a score from 0 to 100, from the reference verdict, data at risk today, network exposure and how critical the asset is, so you know what to fix first.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"></path><path d="M15 16l2 2 4-4"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Reference coverage</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">See how many of your crypto uses the reference could judge, with "did you mean" hints for names it doesn't know. Unrecognised names are never counted as safe.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M12 8v4l2.5 2.5"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Verify a past run</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Check at any time that a past run's sealed findings, inputs and reference data are exactly as they were when it ran.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- remediation planner -->
+<section id="plan" style="border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 360px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Remediation planner</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12; color: #0f2a4f">From findings to a plan your teams can work through.</h2>
+<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #5d6877">Every assessment keeps one living plan up to date. Your teams set owners, dates and status; later assessments confirm what is really fixed.</p>
+<ul style="margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 12px; font-size: 16px; line-height: 1.45">
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>One task per finding, with the suggested replacement and date</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>Group tasks into fixes, such as one library upgrade that closes many findings</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>Owners for every task, with By owner and My tasks views</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>Evidence on tasks and fixes, such as ticket numbers and links</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>A progress chart against your planned dates</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span>The plan as PDF or Excel, and Email me where your organisation turns it on</span></li>
+</ul>
+<a href="https://evoaiglobal.ai/#demo" style="display: inline-block; background: #0044d4; color: #ffffff; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px">Book a Demo</a>
+</div>
+<div style="flex: 1.3 1 520px; min-width: 0">
+<img width="1400" height="1024" loading="lazy" decoding="async" src="assets/remediation-plan.jpg" alt="Remediation plan by owner: tasks to do, critical risk, overdue and accepted risks, work per owner with open tasks and highest open risk, and tasks with risk score, replacement, team, owner, target date and status" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
+<p style="margin: 10px 2px 0; font-size: 12px; color: #5d6877">Remediation plan of a sample inventory (fictional company).</p>
 </div>
 </div>
 </section>
@@ -236,7 +279,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <a href="https://evoaiglobal.ai/#demo" style="display: inline-block; background: #0044d4; color: #ffffff; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px">Book a Demo</a>
 </div>
 <div style="flex: 1.3 1 520px; min-width: 0; display: grid; gap: 18px">
-<img width="1400" height="722" loading="lazy" decoding="async" src="assets/run-page.jpg" alt="Assessment page: readiness report download, at-a-glance readiness, outcome counts and crypto uses grouped by outcome with deprecation and disallow dates and replacements" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
+<img width="1400" height="888" loading="lazy" decoding="async" src="assets/run-page.jpg" alt="Assessment page: readiness report, Excel and JSON downloads, readiness at a glance, outcome counts, remediation plan changes and reference coverage" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; background: #f6f8fb; border: 1px solid #e3e7ec; border-radius: 12px; padding: 16px">
 <img width="909" height="800" loading="lazy" decoding="async" src="assets/sample-report.jpg" alt="First page of a sample PQC readiness report for a fictional company" style="width: 150px; height: auto; display: block; border-radius: 6px; border: 1px solid #d5dbe3; box-shadow: 0 6px 16px rgba(15, 42, 79, 0.12)">
 <div style="flex: 1 1 200px; min-width: 0">
@@ -255,7 +298,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 </div>
 <div style="margin-top: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
 <div style="flex: 1.3 1 520px; min-width: 0; order: 2">
-<img width="1400" height="954" loading="lazy" decoding="async" src="assets/asset-history.jpg" alt="Asset history: every asset against every completed run, with its outcome and priority in each run and not included where a run left it out" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
+<img width="1400" height="1011" loading="lazy" decoding="async" src="assets/asset-history.jpg" alt="Asset history: every asset against every completed run, with its outcome and priority in each run and not included where a run left it out" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
 </div>
 <div style="flex: 1 1 360px; min-width: 0; order: 1">
 <p class="lp-h" style="margin: 0 0 10px; font-size: 26px; font-weight: 700; line-height: 1.2; color: #0f2a4f">Every asset, every run, side by side.</p>
@@ -275,9 +318,10 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #dbe4f1">PQC Secure also works over a REST API. Keep your inventory current from the tools that already know your systems, start assessments on a schedule and pull the results into your own reporting.</p>
 <ul style="margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 15px; color: #dbe4f1">
 <li>· Push your inventory as JSON or a CycloneDX CBOM, preview the changes, then apply or discard them</li>
-<li>· List your assets and asset groups</li>
+<li>· Read your assets and asset groups</li>
 <li>· Start a run on an upload, an asset group or all active assets</li>
 <li>· Fetch run status and results, stamped with the release number and checksum</li>
+<li>· Read the remediation plan to sync tasks into your own ticketing, such as Jira or ServiceNow</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://evoaiglobal.ai/#demo" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 15px">Book a Demo</a>
@@ -294,12 +338,15 @@ Authorization: Bearer pqcs_••••••••
 <span style="color: #8a9bb5">{ "scope": "all", "include_drafts": false }</span>
 
 <span style="color: #8fb3e6">GET</span> /api/v1/runs/{id}/results
+"run": { "release": <span style="color: #9be3a6">2</span>, "reference_snapshot_sha256": <span style="color: #ffd38a">"…"</span> }
+
+<span style="color: #8fb3e6">GET</span> /api/v1/plan/tasks?risk=critical
 <span style="color: #8fb3e6">200 OK</span>
-"run": { "release": <span style="color: #9be3a6">2</span>,
-         "reference_snapshot_sha256": <span style="color: #ffd38a">"…"</span>, … },
-"assets": [ { "asset_id": "HLP-API-01",
-              "group": <span style="color: #ff9b94">"Plan the move"</span>,
-              "pqc_priority": "High", … } ]</pre>
+"tasks": [ { "asset_id": "HLP-API-01",
+             "algorithm": "ECDHE P-256",
+             "risk_score": <span style="color: #ff9b94">75</span>,
+             "replace_with": <span style="color: #9be3a6">"ML-KEM-768"</span>,
+             "target_date": <span style="color: #ffd38a">"2027-03-31"</span>, … } ]</pre>
 <p style="margin: 10px 2px 0; font-size: 12.5px; color: #9fb3cf">Simplified example.</p>
 </div>
 </div>
@@ -386,8 +433,10 @@ Authorization: Bearer pqcs_••••••••
 <li>Rules from the evoAI PQC Standards Manager</li>
 <li>US standards: NIST, NSA CNSA 2.0 and IETF</li>
 <li>Dashboard, PDF, Excel and JSON outputs</li>
-<li>Client API for inventory, runs and results</li>
+<li>Client API for inventory, runs, results and the remediation plan</li>
 <li>Board summary PDF comparing two runs</li>
+<li>Remediation planner with owners, fixes and evidence</li>
+<li>Risk scores, run verification and reference coverage</li>
 </ul>
 </div>
 <div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
@@ -395,6 +444,8 @@ Authorization: Bearer pqcs_••••••••
 <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #3b4552">
 <li>No network or code scanning: we import your scanner's output, we don't scan</li>
 <li>PDF and Excel reports and run comparisons stay in the app, not the API</li>
+<li>The API reads the remediation plan but doesn't change it yet</li>
+<li>No built-in Jira or ServiceNow connectors</li>
 </ul>
 </div>
 </div>
@@ -406,8 +457,8 @@ Authorization: Bearer pqcs_••••••••
 <div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px">
 <div style="background: linear-gradient(140deg, #0f2a4f 0%, #1f4f8f 70%, #2e6ac0 100%); border-radius: 20px; padding: 56px 48px; color: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
 <div style="flex: 1 1 420px; min-width: 0">
-<h2 class="lp-h lp-sec-title" style="margin: 0 0 12px; font-size: 38px; line-height: 1.12">Join early access.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #dbe4f1; max-width: 560px">We're onboarding a small group of organisations. Tell us about your systems and we'll walk you through a readiness assessment of your own inventory.</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 12px; font-size: 38px; line-height: 1.12">See PQC Secure on your own inventory.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #dbe4f1; max-width: 560px">Tell us about your systems and we'll walk you through a readiness assessment and remediation plan for your own inventory.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://evoaiglobal.ai/#demo" style="background: #ffffff; color: #0044d4; font-weight: 700; padding: 15px 28px; border-radius: 9px; text-decoration: none; font-size: 17px">Book a Demo</a>
