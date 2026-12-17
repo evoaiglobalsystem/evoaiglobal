@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PQC Secure: post-quantum readiness assessment | evoAI</title>
-<meta name="description" content="Upload your crypto inventory or a scanner CBOM, or discover it from Azure, and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="description" content="Post-quantum readiness assessment: build a cryptographic inventory from your files, scanner CBOMs or Azure, see which cryptography is quantum-safe, plan your quantum-safe migration by risk, and keep audit evidence cited to NIST, NSA and IETF rules.">
 <link rel="canonical" href="https://evoaiglobal.ai/pqcsecure/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f2a4f">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="evoAI PQC Secure">
 <meta property="og:url" content="https://evoaiglobal.ai/pqcsecure/">
 <meta property="og:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta property="og:description" content="Upload your crypto inventory or a scanner CBOM, or discover it from Azure, and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta property="og:description" content="Post-quantum readiness assessment: build a cryptographic inventory from your files, scanner CBOMs or Azure, see which cryptography is quantum-safe, plan your quantum-safe migration by risk, and keep audit evidence cited to NIST, NSA and IETF rules.">
 <meta property="og:image" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
 <meta property="og:image:secure_url" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -26,7 +26,7 @@
 <meta name="twitter:site" content="@evoaiglobal">
 <meta name="twitter:creator" content="@evoaiglobal">
 <meta name="twitter:title" content="PQC Secure: post-quantum readiness assessment | evoAI">
-<meta name="twitter:description" content="Upload your crypto inventory or a scanner CBOM, or discover it from Azure, and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.">
+<meta name="twitter:description" content="Post-quantum readiness assessment: build a cryptographic inventory from your files, scanner CBOMs or Azure, see which cryptography is quantum-safe, plan your quantum-safe migration by risk, and keep audit evidence cited to NIST, NSA and IETF rules.">
 <meta name="twitter:image" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
 <meta name="twitter:image:alt" content="PQC Secure: know which of your cryptography is quantum-safe">
 <script type="application/ld+json">
@@ -50,7 +50,7 @@
   "applicationCategory": "SecurityApplication",
   "operatingSystem": "Web",
   "url": "https://evoaiglobal.ai/pqcsecure/",
-  "description": "Upload your crypto inventory or a scanner CBOM, or discover it from Azure, and see which of your cryptography is quantum-safe, what to fix first by risk, and a remediation plan to get there, with every finding cited to reviewed NIST, NSA and IETF rules.",
+  "description": "Post-quantum readiness assessment: build a cryptographic inventory from your files, scanner CBOMs or Azure, see which cryptography is quantum-safe, plan your quantum-safe migration by risk, and keep audit evidence cited to NIST, NSA and IETF rules.",
   "image": "https://evoaiglobal.ai/pqcsecure/assets/og-image.png",
   "publisher": {
    "@id": "https://www.evoaiglobal.ai/#organization"
@@ -68,7 +68,15 @@
    "Remediation planner with owners, fixes, evidence and progress tracking",
    "Verification of past runs against sealed findings",
    "Reference coverage with hints for unrecognised names",
-   "Client API for inventory, runs, results and the remediation plan"
+   "Client API for inventory, runs, results and the remediation plan",
+   "Tamper-evident runs sealed with a checksum and verifiable later",
+   "Asset change history: what changed, who changed it and when",
+   "Activity log of sign-ins, uploads, edits, runs and exports, including over the API",
+   "Supplier PQC readiness and evidence on record",
+   "Invite-only access with Owner, Admin, Assessor and Viewer roles",
+   "Sign-in with Google, Microsoft or a one-time email code, with no passwords",
+   "Hybrid post-quantum TLS (X25519MLKEM768) for browsers that support it",
+   "Organisation data isolated by row-level security in the database"
   ]
  }
 ]
@@ -79,6 +87,8 @@
 body{margin:0;background:#ffffff}
 a{color:#1f4f8f}a:hover{color:#0f2a4f}
 .lp-h{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-0.01em}
+@media (max-width:900px){.why-row{grid-template-columns:1fr !important;gap:14px !important}}
+@media (max-width:640px){.why-grid{grid-template-columns:1fr !important}}
 @media (max-width:760px){.lp-hero-title{font-size:38px !important}.lp-sec-title{font-size:30px !important}.lp-pad{padding-left:20px !important;padding-right:20px !important}}
 </style>
 </head>
@@ -93,6 +103,7 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <a href="#how" style="color: #3b4552; text-decoration: none">How it works</a>
 <a href="#features" style="color: #3b4552; text-decoration: none">Features</a>
 <a href="#reports" style="color: #3b4552; text-decoration: none">Reports</a>
+<a href="#why" style="color: #3b4552; text-decoration: none">Why us</a>
 <a href="#security" style="color: #3b4552; text-decoration: none">Security</a>
 <a href="https://pqcsecure.evoaiglobal.ai/signin" style="color: #1f4f8f; text-decoration: none; font-weight: 600">Sign in</a>
 <a href="https://evoaiglobal.ai/#demo" style="color: #ffffff; background: #0044d4; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 600">Book a Demo</a>
@@ -314,6 +325,100 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 <p class="lp-h" style="margin: 0 0 10px; font-size: 26px; font-weight: 700; line-height: 1.2; color: #0f2a4f">Every asset, every run, side by side.</p>
 <p style="margin: 0 0 16px; font-size: 16px; line-height: 1.55; color: #5d6877">Past runs are never overwritten. The Asset history matrix shows each asset's outcome in every assessment, so you can show progress to your board and your auditors.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5d6877">When a new reference release comes out, you get a notice and choose when to assess against it. Your earlier results stay exactly as they were.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- why pqc secure -->
+<section id="why" style="background: #f6f8fb; border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px 64px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Why PQC Secure</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12; color: #0f2a4f">Built to stand up to scrutiny.</h2>
+<p style="margin: 0 0 24px; font-size: 18px; line-height: 1.55; color: #5d6877; max-width: 720px">Clear answers to what auditors, boards and security teams ask about your cryptography.</p>
+<div class="why-row" style="display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 28px 0">
+<p style="margin: 6px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Inventory and risk</p>
+<div class="why-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Every system accounted for.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">A living cryptographic inventory of your systems, built from your own files, scanner CBOMs or Azure.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3 21 2M16 7l3 3M18.5 4.5l2 2"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Every algorithm checked.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Each crypto use gets a post-quantum readiness verdict against current standards, with a replacement and a deadline.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2.5z"/><path d="M4 19.5A2 2 0 0 0 6 22h14v-3"/><path d="M9 7h7M9 11h5"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Cited to the standards.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Findings cite NIST, NSA CNSA 2.0 and IETF rules from a pinned reference release. Run again as standards move to keep crypto agility on track.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Riskiest first.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Quantum-vulnerable cryptography is ranked by a 0&#8209;100 risk score, so effort goes where exposure is highest.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Clear ownership.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Each asset can carry its owning team, and each task a named owner.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Suppliers on record.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Track each vendor's stated PQC readiness and the evidence behind it.</p></div>
+</div>
+</div>
+</div>
+<div class="why-row" style="border-top: 1px solid #e3e7ec; display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 28px 0">
+<p style="margin: 6px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Evidence and audit</p>
+<div class="why-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="m9 15.5 2 2 4-4"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Tamper-evident results.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Every run is sealed with a checksum and can be verified later: audit evidence that holds up.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Every change traceable.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Asset history shows what changed, who changed it and when.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Activity on record.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Sign-ins, uploads, edits, runs and exports are logged, including over the API.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">A plan you can prove.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">A quantum-safe migration plan with owners, target dates, evidence and signed-off risk acceptance.</p></div>
+</div>
+</div>
+</div>
+<div class="why-row" style="border-top: 1px solid #e3e7ec; display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 28px 0">
+<p style="margin: 6px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Security of the service</p>
+<div class="why-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Invite-only by design.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Owner, Admin, Assessor and Viewer roles in each organisation.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h.01M11 12h.01M15 12h.01"/><path d="M3 21 21 3"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">No passwords to steal.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Sign in with Google, Microsoft or a one-time email code.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Quantum-safe in transit.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Hybrid post-quantum TLS (X25519MLKEM768) for browsers that support it.</p></div>
+</div>
+<div class="why-tile" style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 18px 18px 16px">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #eaf1fd; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0044d4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+<div><h3 class="lp-h" style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #0f2a4f">Your data, walled off.</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.5; color: #4a5563">Each organisation's data is isolated by row-level security in the database.</p></div>
+</div>
 </div>
 </div>
 </div>
