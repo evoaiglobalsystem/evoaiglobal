@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PQC Secure Data Retention and Deletion Policy | evoAI</title>
+<meta name="description" content="How evoAI PQC Secure keeps and deletes client data: kept while your organisation uses the service, a 90-day API call log, a full export for Owners, deletion when an Owner asks in the app, written confirmation, and backups clear within 30 days.">
+<link rel="canonical" href="https://evoaiglobal.ai/pqcsecure/data-retention.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f2a4f">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="evoAI PQC Secure">
+<meta property="og:url" content="https://evoaiglobal.ai/pqcsecure/data-retention.html">
+<meta property="og:title" content="PQC Secure Data Retention and Deletion Policy | evoAI">
+<meta property="og:description" content="How evoAI PQC Secure keeps and deletes client data: kept while your organisation uses the service, a 90-day API call log, a full export for Owners, deletion when an Owner asks in the app, written confirmation, and backups clear within 30 days.">
+<meta property="og:image" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
+<meta property="og:image:secure_url" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PQC Secure: know which of your cryptography is quantum-safe">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@evoaiglobal">
+<meta name="twitter:title" content="PQC Secure Data Retention and Deletion Policy | evoAI">
+<meta name="twitter:description" content="How evoAI PQC Secure keeps and deletes client data: kept while your organisation uses the service, a 90-day API call log, a full export for Owners, deletion when an Owner asks in the app, written confirmation, and backups clear within 30 days.">
+<meta name="twitter:image" content="https://evoaiglobal.ai/pqcsecure/assets/og-image.png">
+<meta name="twitter:image:alt" content="PQC Secure: know which of your cryptography is quantum-safe">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#1f4f8f}a:hover{color:#0f2a4f}
+.lp-h{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-0.01em}
+.sla-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sla-card{border:1px solid #e3e7ec;border-radius:12px;padding:18px 20px;background:#ffffff}
+.sla-card h2{margin:0 0 8px;font-size:18px;font-weight:600;color:#0f2a4f}
+.sla-card p,.sla-card li{font-size:14.5px;line-height:1.55;color:#3b4552}
+.sla-card p{margin:0 0 6px}
+.sla-card ul{margin:0;padding-left:18px}
+.sla-card li{margin:0 0 4px}
+.sla-wide{grid-column:1 / -1}
+.sla-kpi{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sla-kpi div{flex:1 1 170px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.22);border-radius:10px;padding:10px 14px}
+.sla-kpi b{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:24px;color:#ffffff}
+.sla-kpi span{font-size:13px;color:#cfe0f5}
+@media screen and (max-width:760px){.sla-grid{grid-template-columns:1fr}.lp-sec-title{font-size:30px !important}.lp-pad{padding-left:20px !important;padding-right:20px !important}}
+@page{size:A4;margin:10mm 11mm}
+@media print{
+ .no-print{display:none !important}
+ .sla-band{padding:16px 22px 16px !important;border-radius:10px}
+ .sla-band h1{font-size:26px !important;margin-bottom:4px !important}
+ .sla-band p{font-size:12px !important}
+ .sla-kpi{margin-top:10px;gap:8px;flex-wrap:nowrap}
+ .sla-kpi div{flex:1 1 0}
+ .sla-kpi div{padding:6px 10px}
+ .sla-kpi b{font-size:17px}
+ .sla-kpi span{font-size:10.5px}
+ .sla-main{padding:12px 0 0 !important}
+ .sla-grid{gap:9px}
+ .sla-card{padding:9px 12px;border-radius:8px;break-inside:avoid}
+ .sla-card h2{font-size:13px;margin-bottom:4px}
+ .sla-card p,.sla-card li{font-size:10.3px;line-height:1.42}
+ .sla-card p{margin-bottom:3px}
+ .sla-card li{margin-bottom:2px}
+ .sla-head{padding:0 0 10px !important}
+ .sla-foot{padding:8px 0 0 !important;font-size:9.2px !important}
+ .lp-pad{padding-left:0 !important;padding-right:0 !important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1c2430; background: #ffffff; min-width: 0">
+
+<!-- navigation -->
+<header style="border-bottom: 1px solid #e3e7ec; background: #ffffff">
+<nav class="lp-pad sla-head" aria-label="Main" style="max-width: 1100px; margin: 0 auto; padding: 14px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<a href="./" style="display: flex; align-items: center"><img width="800" height="296" src="assets/pqc-secure-logo.png" alt="evoAI PQC Secure" style="height: 46px; width: auto; display: block"></a>
+<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px; font-weight: 500">
+<a href="./" style="color: #3b4552; text-decoration: none">&larr; Back to PQC Secure</a>
+<a href="https://pqcsecure.evoaiglobal.ai/signin" style="color: #1f4f8f; text-decoration: none; font-weight: 600">Sign in</a>
+<a href="data-retention.pdf" style="color: #1f4f8f; background: #ffffff; padding: 10px 17px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 1px solid #1f4f8f">Download PDF</a>
+</div>
+</nav>
+</header>
+
+<main class="lp-pad sla-main" style="max-width: 1100px; margin: 0 auto; padding: 32px 40px 24px">
+
+<!-- title band -->
+<section class="sla-band" style="background: linear-gradient(160deg, #0f2a4f 0%, #1a467f 55%, #2558a3 100%); color: #ffffff; border-radius: 14px; padding: 34px 36px 30px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #cfe0f5">evoAI PQC Secure</p>
+<h1 class="lp-h lp-sec-title" style="margin: 0 0 10px; font-size: 40px; line-height: 1.1; font-weight: 700">Data Retention and Deletion Policy</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #dbe4f1">Version 1.0 &middot; Effective 19 December 2026 &middot; Applies to PQC Secure at pqcsecure.evoaiglobal.ai</p>
+<div class="sla-kpi">
+<div><b>While active</b><span>We keep your data while your organisation uses PQC Secure</span></div>
+<div><b>90 days</b><span>How long we keep the API call log</span></div>
+<div><b>On request</b><span>An Owner asks in the app; we erase it all at once</span></div>
+<div><b>30 days</b><span>Erased data is gone from every backup</span></div>
+</div>
+</section>
+
+<div class="sla-grid" style="margin-top: 22px">
+
+<section class="sla-card">
+<h2 class="lp-h">1. What this policy covers</h2>
+<ul>
+<li><b>Organisation data:</b> your asset and cryptography inventory, the original files you upload, assessment runs and their sealed evidence, reports, the remediation plan, asset groups, task contacts, API keys and the activity log.</li>
+<li><b>Account data:</b> each member's name, email address, sign-in method and sessions, and sign-in details in the activity log, such as IP address and browser.</li>
+<li>We hold this data only to provide PQC Secure to your organisation. <b>We never sell it, share it for marketing or use it to train AI models.</b></li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">2. While you use PQC Secure</h2>
+<ul>
+<li>We keep your data for as long as your organisation uses the service. Past assessment runs are never overwritten, so you keep a history you can compare and verify.</li>
+<li><b>API call log:</b> we keep a log of calls made with each API key for <b>90 days</b>. It records the time, endpoint and result, never the data sent.</li>
+<li>Sign-in codes expire after 10 minutes. A remembered device stays signed in for up to 30 days.</li>
+<li>Suspending an organisation locks members out but does not delete any data.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">3. Taking your data with you</h2>
+<ul>
+<li>Members download as they work: the asset list (CSV or Excel), run reports (PDF and Excel), run snapshots, the original uploaded files and the remediation plan. What each member can download depends on their role.</li>
+<li><b>Download everything:</b> where we have enabled it for your organisation, Owners can download all of its data as one zip, encrypted with a password they choose. We never store that password.</li>
+<li>A finished zip stays on our servers for up to 2 days and is deleted once it has been downloaded.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">4. Asking us to delete your data</h2>
+<ul>
+<li>Any Owner can ask from <b>Organisation &gt; Settings &gt; Delete all our data</b>. They type the organisation's name, can add a reason, and confirm with a code we email to them.</li>
+<li>Nothing is deleted at this point. Your organisation keeps working, and every Owner and evoAI are emailed.</li>
+<li><b>Any Owner can cancel</b> the request until we suspend the organisation.</li>
+<li>If you want a copy first, take a Download everything zip. If it is not enabled for you, tick the box on the request and we will enable it before we go ahead.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">5. How we delete it</h2>
+<ul>
+<li>We suspend the organisation, so members can no longer sign in to it. Then we erase all of its data from the live service <b>at once</b>, in a single step.</li>
+<li>We send the Owner a written <b>Confirmation of data deletion</b>. It gives a deletion reference, the date, what was erased and the date by which backups are clear.</li>
+<li>Deletion is permanent. We cannot recover an organisation once it has been erased.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">6. What is erased</h2>
+<ul>
+<li>All the organisation data listed in section 1, including the activity log, the record of emails we sent for you, the API call log and any Download everything zips still on our servers.</li>
+<li>Member accounts that belong to no other organisation. A person who is also a member of another organisation keeps their account there.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">7. Backups</h2>
+<ul>
+<li>We take encrypted backups every night and never edit them afterwards. Erased data leaves them as they expire, <b>within 30 days</b> of erasure.</li>
+<li>If we ever restore the service from a backup, we first erase every organisation that was deleted after that backup was made, and only then bring the service back.</li>
+</ul>
+</section>
+
+<section class="sla-card">
+<h2 class="lp-h">8. What we keep after erasure</h2>
+<ul>
+<li><b>One erasure record:</b> the organisation's name and ID, the deletion reference, who asked and when, the reason, who carried it out and when, and how many records went. It holds no inventory, results, files or member details.</li>
+<li>Contracts, invoices and correspondence that the law requires us to keep. These are held outside PQC Secure for as long as the law requires.</li>
+</ul>
+</section>
+
+<section class="sla-card sla-wide">
+<h2 class="lp-h">9. Requests from individuals (GDPR, CCPA and similar laws)</h2>
+<ul>
+<li>Any member can ask for a copy of the personal data we hold about them, or ask us to delete it. Email <a href="mailto:support@evoaiglobal.ai">support@evoaiglobal.ai</a> from the address you sign in with. We respond <b>within 30 days</b>.</li>
+<li>Your organisation's Owners and Admins can also remove you from the organisation at any time.</li>
+<li>Some records you created belong to your organisation's evidence trail, such as uploads, changes and activity log entries. They stay with the organisation until the organisation is erased.</li>
+<li>If you are an organisation's only Owner, you must hand ownership to another member before we can delete your account.</li>
+</ul>
+</section>
+
+<section class="sla-card sla-wide">
+<h2 class="lp-h">10. Service providers, contact and changes</h2>
+<p>PQC Secure runs on DigitalOcean (servers), Neon (database), Cloudflare (network and backup storage) and Brevo (email). Google and Microsoft are used for sign-in. These providers keep short-lived operational logs under their own policies.</p>
+<p>Send questions and requests to <a href="mailto:support@evoaiglobal.ai">support@evoaiglobal.ai</a>, or use the <b>Contact support</b> form in the app. If we change this policy, we post the new version here with its effective date.</p>
+<p>See also the evoAI <a href="https://evoaiglobal.ai/privacy-policy.html">Privacy Policy</a> (section 10), the <a href="https://evoaiglobal.ai/terms.html">Terms &amp; Conditions</a> (section 12) and the PQC Secure <a href="sla.html">Service Level Agreement</a>.</p>
+</section>
+
+</div>
+
+<p class="no-print" style="margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="./" style="background: #0044d4; color: #ffffff; font-weight: 700; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-size: 15px">&larr; Back to the product page</a>
+<a href="data-retention.pdf" style="color: #1f4f8f; font-weight: 600; padding: 11px 19px; border-radius: 9px; text-decoration: none; font-size: 15px; border: 1px solid #1f4f8f">Download PDF</a>
+</p>
+<p class="sla-foot" style="margin: 18px 0 0; padding-top: 14px; border-top: 1px solid #eef1f4; font-size: 12.5px; line-height: 1.6; color: #6b7583">PQC Secure is a product of evoAI &middot; Evolve. Automate. Accelerate. &middot; evoaiglobal.ai &middot; &copy; 2026 evoAI. PQC Secure provides readiness assessment and guidance only; it is not legal, compliance or security advice.</p>
+</main>
+
+</div>
+</body>
+</html>
