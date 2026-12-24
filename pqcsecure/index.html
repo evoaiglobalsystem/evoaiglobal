@@ -83,6 +83,68 @@
    "Accounts can be switched off at once, signing the person out everywhere",
    "90-day log of every client API call, never the data sent"
   ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Why act now, when quantum computers aren't here yet?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Data sent today can be recorded now and decrypted later, once a large enough quantum computer exists. This is called “harvest now, decrypt later”. Moving an organisation’s cryptography also takes years, so the work has to start well before that day. NIST’s transition plan (IR 8547) sets 2030 and 2035 as the dates for moving away from RSA and elliptic-curve cryptography, and NSA CNSA 2.0 sets dates of its own. PQC Secure flags long-lived data that is at risk today and shows the deadline wherever the standards set one."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "We have no list of our encryption. Can we still start?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Start with what you have: a CSV or JSON file, a CycloneDX CBOM from your crypto scanner, our read-only discovery scripts for Azure, AWS or Google Cloud, or a check of the public websites on a domain you have proved is yours. An incomplete file is welcome. It is stored as it is, and the check before each assessment shows exactly what is missing."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What do your discovery scripts do in our cloud?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "You run them yourself, in your own cloud shell. They need only read access, change nothing and write the upload file in your own account. They send nothing to evoAI: you decide whether to upload the file. Every version is listed with its checksum, and older versions can be downloaded, so your security team can review a script before you run it."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Who can see our data, and can we take it with us or have it deleted?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "The people you invite. evoAI support can look at it only when you allow it, read-only and for a limited time. Each organisation’s data is kept apart by row-level security in the database, and roles decide who can upload, assess and export. We never use your data to train AI models. Owners can download everything as one password-protected zip, once evoAI turns it on for your organisation. When you ask, evoAI deletes all of your organisation’s data in one step, with a deletion confirmation, and backups age out within 30 days. See our Data Retention and Deletion Policy."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Which standards do you assess against?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "evoAI’s reviewed rule set, PQC Secure Standards: NIST FIPS 203 and 204, NIST IR 8547, NSA CNSA 2.0, IETF RFCs and more. Every assessment is pinned to a release number and checksum, and each finding names the rule, standard and section behind it. Draft standards are left out unless you choose to include them."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do we get a certificate or a compliance score?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. PQC Secure gives a readiness assessment and guidance, with the evidence behind every finding. Its readiness figure is our own measure of your progress, not an official or compliance score. It is not legal, compliance or security advice, and results should be reviewed by qualified staff before you act on them."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How do we get started?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Book a demo or contact us. evoAI sets up your organisation and invites its first Owner, who then invites the rest of your team. Everyone signs in with Google, Microsoft or a one-time email code, with no passwords. Our Service Level Agreement sets out availability and support hours."
+    }
+   }
+  ]
  }
 ]
 </script>
@@ -95,6 +157,9 @@ a{color:#1f4f8f}a:hover{color:#0f2a4f}
 @media (max-width:900px){.why-row{grid-template-columns:1fr !important;gap:14px !important}}
 @media (max-width:640px){.why-grid{grid-template-columns:1fr !important}}
 @media (max-width:760px){.lp-hero-title{font-size:38px !important}.lp-sec-title{font-size:30px !important}.lp-pad{padding-left:20px !important;padding-right:20px !important}}
+.lp-faq summary::-webkit-details-marker{display:none}
+.lp-faq[open] .lp-faq-icon{transform:rotate(45deg)}
+.lp-faq summary:focus-visible{outline:2px solid #0044d4;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -603,6 +668,68 @@ Authorization: Bearer pqcs_••••••••
 <li>No built-in Jira or ServiceNow connectors</li>
 </ul>
 </div>
+</div>
+</div>
+</section>
+
+<!-- frequently asked questions -->
+<section id="faq">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px 0; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">FAQ</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 14px; font-size: 34px; line-height: 1.15; color: #0f2a4f">Questions we are often asked.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5d6877">Something else on your mind? <a href="https://evoaiglobal.ai/#contact" style="color: #1f4f8f; text-decoration: underline; text-underline-offset: 3px">Contact us</a>.</p>
+</div>
+<div style="flex: 1.4 1 420px; min-width: 0">
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">Why act now, when quantum computers aren't here yet?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Data sent today can be recorded now and decrypted later, once a large enough quantum computer exists. This is called “harvest now, decrypt later”. Moving an organisation’s cryptography also takes years, so the work has to start well before that day.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">NIST’s transition plan (IR 8547) sets 2030 and 2035 as the dates for moving away from RSA and elliptic-curve cryptography, and NSA CNSA 2.0 sets dates of its own. PQC Secure flags long-lived data that is at risk today and shows the deadline wherever the standards set one.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">We have no list of our encryption. Can we still start?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Yes. Start with what you have: a CSV or JSON file, a CycloneDX CBOM from your crypto scanner, our read-only discovery scripts for Azure, AWS or Google Cloud, or a check of the public websites on a domain you have proved is yours.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">An incomplete file is welcome. It is stored as it is, and the check before each assessment shows exactly what is missing.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">What do your discovery scripts do in our cloud?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">You run them yourself, in your own cloud shell. They need only read access, change nothing and write the upload file in your own account. They send nothing to evoAI: you decide whether to upload the file.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Every version is listed with its checksum, and older versions can be downloaded, so your security team can review a script before you run it.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">Who can see our data, and can we take it with us or have it deleted?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">The people you invite. evoAI support can look at it only when you allow it, read-only and for a limited time. Each organisation’s data is kept apart by row-level security in the database, and roles decide who can upload, assess and export. We never use your data to train AI models.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Owners can download everything as one password-protected zip, once evoAI turns it on for your organisation. When you ask, evoAI deletes all of your organisation’s data in one step, with a deletion confirmation, and backups age out within 30 days. See our <a href="data-retention.html" style="color: #1f4f8f; text-decoration: underline; text-underline-offset: 3px">Data Retention and Deletion Policy</a>.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">Which standards do you assess against?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">evoAI’s reviewed rule set, <a href="https://pqcstandards.evoaiglobal.ai/" style="color: #1f4f8f; text-decoration: underline; text-underline-offset: 3px">PQC Secure Standards</a>: NIST FIPS 203 and 204, NIST IR 8547, NSA CNSA 2.0, IETF RFCs and more.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Every assessment is pinned to a release number and checksum, and each finding names the rule, standard and section behind it. Draft standards are left out unless you choose to include them.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">Do we get a certificate or a compliance score?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">No. PQC Secure gives a readiness assessment and guidance, with the evidence behind every finding. Its readiness figure is our own measure of your progress, not an official or compliance score.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">It is not legal, compliance or security advice, and results should be reviewed by qualified staff before you act on them.</p>
+</div>
+</details>
+<details class="lp-faq" style="border-bottom: 1px solid #e3e7ec">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none"><h3 class="lp-h" style="margin: 0; font-size: 19px; line-height: 1.35; color: #0f2a4f">How do we get started?</h3><span class="lp-faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 28px; height: 28px; border-radius: 999px; background: #e8f0fb; color: #1f4f8f; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; line-height: 1">+</span></summary>
+<div style="padding: 0 44px 20px 0">
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Book a demo or contact us. evoAI sets up your organisation and invites its first Owner, who then invites the rest of your team. Everyone signs in with Google, Microsoft or a one-time email code, with no passwords.</p>
+<p style="margin: 0 0 10px; font-size: 16px; line-height: 1.6; color: #3b4552">Our <a href="sla.html" style="color: #1f4f8f; text-decoration: underline; text-underline-offset: 3px">Service Level Agreement</a> sets out availability and support hours.</p>
+</div>
+</details>
 </div>
 </div>
 </section>
