@@ -14,13 +14,31 @@
   </url>
   <url>
     <loc>https://evoaiglobal.ai/privacy-policy.html</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://evoaiglobal.ai/terms.html</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://evoaiglobal.ai/pqcsecure/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://evoaiglobal.ai/pqcsecure/sla</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://evoaiglobal.ai/pqcsecure/data-retention</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

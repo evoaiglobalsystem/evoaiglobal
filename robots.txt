@@ -1,0 +1,7 @@
+# evoaiglobal.ai
+# Cloudflare adds its managed AI-crawler rules above this file.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://evoaiglobal.ai/sitemap.xml
