@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PQC Readiness Scanner: post-quantum TLS check for your websites | evoAI</title>
+<meta name="description" content="Check how ready a website or API is for post-quantum cryptography. Tests ML-KEM key exchange, TLS version, certificate, signature and cipher on every address, with a score, a confidence level and clear next steps.">
+<link rel="canonical" href="https://www.evoaiglobal.ai/pqcscanner/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f2a4f">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="evoAI">
+<meta property="og:url" content="https://www.evoaiglobal.ai/pqcscanner/">
+<meta property="og:title" content="PQC Readiness Scanner: post-quantum TLS check for your websites | evoAI">
+<meta property="og:description" content="Check how ready a website or API is for post-quantum cryptography: ML-KEM key exchange, TLS, certificate and cipher, with a score, confidence and next steps.">
+<meta property="og:image" content="https://www.evoaiglobal.ai/pqcscanner/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PQC Readiness Scanner: is your website ready for quantum computers?">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@evoaiglobal">
+<meta name="twitter:creator" content="@evoaiglobal">
+<meta name="twitter:title" content="PQC Readiness Scanner: post-quantum TLS check for your websites | evoAI">
+<meta name="twitter:description" content="Check how ready a website or API is for post-quantum cryptography: ML-KEM key exchange, TLS, certificate and cipher, with a score, confidence and next steps.">
+<meta name="twitter:image" content="https://www.evoaiglobal.ai/pqcscanner/assets/og-image.png">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.evoaiglobal.ai/#organization",
+  "name": "evoAI",
+  "url": "https://www.evoaiglobal.ai/",
+  "logo": "https://evoaiglobal.ai/images/logo.png",
+  "sameAs": [
+   "https://x.com/evoaiglobal"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PQC Readiness Scanner",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "Web",
+  "url": "https://www.evoaiglobal.ai/pqcscanner/",
+  "description": "Checks how ready a TLS endpoint is for post-quantum cryptography: ML-KEM key exchange, TLS version, certificate key, signature and cipher suite, with a readiness score, a confidence level and next steps.",
+  "image": "https://www.evoaiglobal.ai/pqcscanner/assets/og-image.png",
+  "publisher": {
+   "@id": "https://www.evoaiglobal.ai/#organization"
+  },
+  "featureList": [
+   "Hybrid and standalone ML-KEM key exchange detection",
+   "Every address of a hostname tested, with two independent probe methods",
+   "0-100 readiness score with confidence and stated limits",
+   "Prioritised next steps and openssl commands to verify",
+   "Printable PDF report, CSV and JSON export",
+   "REST API with API keys"
+  ]
+ }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#1f4f8f}a:hover{color:#0f2a4f}
+.lp-h{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-0.01em}
+@media (max-width:760px){.lp-hero-title{font-size:38px !important}.lp-sec-title{font-size:30px !important}.lp-pad{padding-left:20px !important;padding-right:20px !important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1c2430; background: #ffffff; min-width: 0">
+
+<!-- navigation -->
+<header style="border-bottom: 1px solid #e3e7ec; background: #ffffff">
+<nav class="lp-pad" aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 14px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<a href="#top" style="display: flex; align-items: center"><img width="1000" height="274" src="assets/scanner-logo.png" alt="PQC Readiness Scanner" style="height: 44px; width: auto; display: block"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px; font-weight: 500">
+<a href="#how" style="color: #3b4552; text-decoration: none">How it works</a>
+<a href="#checks" style="color: #3b4552; text-decoration: none">What it checks</a>
+<a href="#demo" style="color: #3b4552; text-decoration: none">Product tour</a>
+<a href="#developers" style="color: #3b4552; text-decoration: none">Developers</a>
+<a href="#coverage" style="color: #3b4552; text-decoration: none">Coverage</a>
+<a href="https://pqcscan.evoaiglobal.ai/" style="color: #1f4f8f; text-decoration: none; font-weight: 600">Open scanner</a>
+<a href="https://evoaiglobal.ai/#demo" style="color: #ffffff; background: #0044d4; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 600">Book a Demo</a>
+<a href="#contact" style="color: #1f4f8f; background: #ffffff; padding: 10px 17px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 1px solid #1f4f8f">Request an API key</a>
+</div>
+</nav>
+</header>
+<main>
+
+<!-- hero -->
+<section id="top" style="background: linear-gradient(160deg, #0f2a4f 0%, #1a467f 55%, #2558a3 100%); color: #ffffff">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 40px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 18px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #cfe0f5; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); padding: 6px 12px; border-radius: 999px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #6fd08a"></span>Live · evoAI PQC Readiness Suite</p>
+<h1 class="lp-h lp-hero-title" style="margin: 0 0 20px; font-size: 54px; line-height: 1.06; font-weight: 700">Is your website ready for quantum computers?</h1>
+<p style="margin: 0 0 30px; font-size: 19px; line-height: 1.55; color: #dbe4f1; max-width: 560px">Enter a website or API address and see in seconds whether its connections are protected with post-quantum cryptography, how sure the result is, and exactly what to fix first.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px">
+<a href="https://pqcscan.evoaiglobal.ai/" style="background: #0044d4; color: #ffffff; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,0.25)">Open the scanner</a>
+<a href="#contact" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px">Request an API key</a>
+<a href="#how" style="color: #ffffff; font-weight: 600; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 16px; border: 1px solid rgba(255,255,255,0.5)">See how it works</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #b9cbe3; line-height: 1.5">Checks ML-KEM key exchange (NIST FIPS 203, hybrid and standalone), TLS version, certificate key, signature and cipher suite on public HTTPS endpoints.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<figure style="margin: 0; background: #ffffff; border-radius: 14px; padding: 10px; box-shadow: 0 24px 60px rgba(5, 18, 40, 0.45)">
+<div style="display: flex; gap: 6px; padding: 2px 4px 10px" aria-hidden="true"><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #e3e7ec"></span></div>
+<img width="1400" height="770" src="assets/scan-dashboard.png" alt="Scan dashboard: average readiness score 64 out of 100, 2 of 3 sites with post-quantum key exchange, scores by site and pass rate by check" style="width: 100%; height: auto; display: block; border-radius: 8px">
+<figcaption style="font-size: 12px; color: #5d6877; padding: 10px 4px 2px">Scan of three sample sites (illustrative results).</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- why now -->
+<section style="background: #f6f8fb; border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #0f2a4f; border-radius: 12px; padding: 22px; color: #ffffff">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 22px; font-weight: 700; line-height: 1.2">Harvest now, decrypt later</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #dbe4f1">Traffic recorded today can be decrypted once quantum computers arrive. Key exchange is the part to protect first.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 34px; font-weight: 700; color: #0f2a4f">2030</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">First NSA CNSA 2.0 deadlines for national security systems, starting with networking equipment.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 34px; font-weight: 700; color: #9a5b00">2031</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">NIST IR 8547 deprecates RSA and elliptic-curve cryptography for key establishment and signatures.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 22px">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 34px; font-weight: 700; color: #b42318">2036</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">The same algorithms become disallowed. Finding what your public sites use is the first step.</p>
+</div>
+</div>
+</section>
+
+<!-- how it works -->
+<section id="how">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">How it works</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 14px; font-size: 40px; line-height: 1.12; color: #0f2a4f; max-width: 760px">From a list of addresses to a clear answer in seconds.</h2>
+<p style="margin: 0 0 44px; font-size: 18px; line-height: 1.55; color: #5d6877; max-width: 720px">No agents to install and nothing to change on your servers. The scanner connects the way a browser does and reports what each site really offers.</p>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">1</span>
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Enter targets</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Up to ten websites or APIs per scan, such as yoursite.com or api.yoursite.com:8443. You confirm you own them or are allowed to test them.</p>
+</li>
+<li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">2</span>
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Probe every address</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Each hostname is resolved once and up to three of its addresses are tested, because CDNs often answer differently. Two independent probe methods check each one.</p>
+</li>
+<li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">3</span>
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Score and conclude</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Five checks add up to a score out of 100. A conclusion says what was proven, how confident the result is and what was not tested.</p>
+</li>
+<li style="border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<span class="lp-h" style="display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #e8f0fb; color: #1f4f8f; font-weight: 700; font-size: 18px; margin-bottom: 16px">4</span>
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Act and share</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Get prioritised fixes, commands to double-check with your own tools, and a PDF report, CSV or JSON to pass on.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<!-- what it checks -->
+<section id="checks" style="background: #f6f8fb; border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">What it checks</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 14px; font-size: 40px; line-height: 1.12; color: #0f2a4f; max-width: 760px">Five checks, weighted by quantum risk.</h2>
+<p style="margin: 0 0 36px; font-size: 18px; line-height: 1.55; color: #5d6877; max-width: 720px">Key exchange carries the most weight, because it is what protects recorded traffic. Each check is rated pass, warn or fail; <a href="https://pqcscan.evoaiglobal.ai/help">how the score works</a> explains every point.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 40px">
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-top: 4px solid #1f4f8f; border-radius: 12px; padding: 20px">
+<p class="lp-h" style="margin: 0 0 4px; font-size: 30px; font-weight: 700; color: #0f2a4f">40</p>
+<h3 class="lp-h" style="margin: 0 0 6px; font-size: 17px; color: #0f2a4f">Key exchange</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3b4552">Does the server accept ML-KEM, hybrid (X25519MLKEM768) or standalone?</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-top: 4px solid #2e6ac0; border-radius: 12px; padding: 20px">
+<p class="lp-h" style="margin: 0 0 4px; font-size: 30px; font-weight: 700; color: #0f2a4f">25</p>
+<h3 class="lp-h" style="margin: 0 0 6px; font-size: 17px; color: #0f2a4f">Certificate key</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3b4552">Type and size of the certificate's key, such as RSA 2048 or ECDSA P-256.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-top: 4px solid #2e6ac0; border-radius: 12px; padding: 20px">
+<p class="lp-h" style="margin: 0 0 4px; font-size: 30px; font-weight: 700; color: #0f2a4f">15</p>
+<h3 class="lp-h" style="margin: 0 0 6px; font-size: 17px; color: #0f2a4f">Cipher suite</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3b4552">Strength of the encryption used once the connection is set up.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-top: 4px solid #1a7f4b; border-radius: 12px; padding: 20px">
+<p class="lp-h" style="margin: 0 0 4px; font-size: 30px; font-weight: 700; color: #0f2a4f">10</p>
+<h3 class="lp-h" style="margin: 0 0 6px; font-size: 17px; color: #0f2a4f">TLS version</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3b4552">Post-quantum groups only exist in TLS 1.3, so older versions hold you back.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-top: 4px solid #1a7f4b; border-radius: 12px; padding: 20px">
+<p class="lp-h" style="margin: 0 0 4px; font-size: 30px; font-weight: 700; color: #0f2a4f">10</p>
+<h3 class="lp-h" style="margin: 0 0 6px; font-size: 17px; color: #0f2a4f">Signature</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3b4552">The algorithm the certificate is signed with.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="12" cy="18" r="2.2"></circle><path d="M8.2 6h7.6M7.2 8l3.6 8M16.8 8l-3.6 8"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Every address, not just one</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">If some of a site's servers offer post-quantum key exchange and others don't, you see "partially quantum-safe" and which address is behind.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Two probes, honest confidence</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">One probe asks which groups the server knows; a browser-like handshake sees which one it actually picks. A negative is rated high confidence only when both agree.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Next steps in priority order</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Fixes are grouped across all your sites, with the most urgent first. Certificate migration goes on a watch list until public CAs issue post-quantum certificates.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6"></path><path d="M12 19h8"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Verify it yourself</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Each result comes with openssl commands, so your team can confirm it from another network before reporting it.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6M8 13h8M8 17h5"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Report, CSV and JSON</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">A printable PDF with executive summary, findings and evidence, prepared for a named client, plus CSV and JSON exports of every result.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 26px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f4f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
+<h3 class="lp-h" style="margin: 14px 0 8px; font-size: 19px; color: #0f2a4f">Safe by design</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Only public addresses on standard HTTPS ports are scanned, never internal networks. Scans are rate-limited and covered by a published acceptable use policy.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- demo -->
+<section id="demo">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">See it in action</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12; color: #0f2a4f">One scan, four ways to read it.</h2>
+<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #5d6877">The same results, shown the way each reader needs them, from a quick answer for managers to the raw evidence for engineers.</p>
+<ul style="margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 12px; font-size: 16px; line-height: 1.45">
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span><strong>Dashboard:</strong> average score, key exchange verdicts, scores by site and priority actions</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span><strong>Table:</strong> one row per site, every check with its points</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span><strong>Analysis:</strong> sortable, searchable tables of findings, addresses and next steps</span></li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg><span><strong>Cards:</strong> the full story for each site, with its conclusion and evidence</span></li>
+</ul>
+<a href="https://pqcscan.evoaiglobal.ai/" style="display: inline-block; background: #0044d4; color: #ffffff; font-weight: 700; padding: 14px 24px; border-radius: 9px; text-decoration: none; font-size: 16px">Open the scanner</a>
+</div>
+<div style="flex: 1.2 1 480px; min-width: 0; display: grid; gap: 18px">
+<img width="1400" height="455" loading="lazy" decoding="async" src="assets/scan-table.png" alt="Table view: one row per site with its score and the result of each of the five checks" style="width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #e3e7ec; box-shadow: 0 12px 32px rgba(15, 42, 79, 0.12)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; background: #f6f8fb; border: 1px solid #e3e7ec; border-radius: 12px; padding: 16px">
+<img width="911" height="1288" loading="lazy" decoding="async" src="assets/sample-report.png" alt="First page of a sample post-quantum readiness report" style="width: 150px; height: auto; display: block; border-radius: 6px; border: 1px solid #d5dbe3; box-shadow: 0 6px 16px rgba(15, 42, 79, 0.12)">
+<div style="flex: 1 1 200px; min-width: 0">
+<p class="lp-h" style="margin: 0 0 6px; font-size: 18px; font-weight: 700; color: #0f2a4f">Readiness report, ready to share</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3b4552">Executive summary, dashboard and priority actions, then every site's findings and evidence, and how the score is calculated. Add your client's name and your authorisation reference.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- developers -->
+<section id="developers" style="background: #0f2a4f; color: #ffffff">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #9cc0ef">For developers</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 16px; font-size: 40px; line-height: 1.12">Build it into your pipeline.</h2>
+<p style="margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #dbe4f1">The same scan is available as a REST API. Check your sites after every deployment, feed results into your dashboards, or add post-quantum checks to your own assessment tool.</p>
+<ul style="margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 15px; color: #dbe4f1">
+<li>· One call scans up to ten targets and returns every detail as JSON</li>
+<li>· API keys sent in a header, never in the URL</li>
+<li>· Each result shows when it was scanned and whether it came from a short cache</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" style="background: #ffffff; color: #0f2a4f; font-weight: 700; padding: 13px 22px; border-radius: 9px; text-decoration: none; font-size: 15px">Request an API key</a>
+<a href="https://pqcscan.evoaiglobal.ai/help" style="color: #ffffff; font-weight: 600; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-size: 15px; border: 1px solid rgba(255,255,255,0.45)">How the score works</a>
+</div>
+</div>
+<div style="flex: 1.2 1 480px; min-width: 0">
+<pre aria-label="Example API request and response" style="margin: 0; background: #071a33; border: 1px solid #23426f; border-radius: 14px; padding: 22px 24px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; line-height: 1.6; color: #dce6f5; white-space: pre"><span style="color: #8fb3e6">POST</span> /api/v1/scan
+X-API-Key: ••••••••
+
+<span style="color: #8a9bb5">{ "targets": ["shop.example.com"] }</span>
+
+<span style="color: #8fb3e6">200 OK</span>
+"target": "shop.example.com",
+"score": <span style="color: #9be3a6">79</span>,
+"verdict": { "title": <span style="color: #9be3a6">"PQC key exchange enabled"</span> },
+"conclusion": {
+  "label": "Confirmed: hybrid PQC key exchange",
+  "confidence": <span style="color: #9be3a6">"high"</span>, … },
+"findings": [
+  { "check": "Key exchange",
+    "value": "X25519MLKEM768", "status": <span style="color: #9be3a6">"pass"</span> },
+  { "check": "Certificate key",
+    "value": "ECDSA P-256", "status": <span style="color: #ffd38a">"warn"</span> }, … ],
+"next_steps": [ … ]</pre>
+</div>
+</div>
+</section>
+
+<!-- who it is for -->
+<section>
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Built for</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 40px; font-size: 40px; line-height: 1.12; color: #0f2a4f">A quick, honest first look at post-quantum readiness.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<div style="border-top: 4px solid #1f4f8f; background: #f6f8fb; border-radius: 0 0 14px 14px; padding: 24px">
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Security and IT teams</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">See which of your public sites already use post-quantum key exchange, which are behind, and what to ask your CDN or hosting provider for.</p>
+</div>
+<div style="border-top: 4px solid #2e6ac0; background: #f6f8fb; border-radius: 0 0 14px 14px; padding: 24px">
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Consultancies and auditors</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Start a client conversation with evidence: a branded report for their public estate, with the authorisation reference on record.</p>
+</div>
+<div style="border-top: 4px solid #1a7f4b; background: #f6f8fb; border-radius: 0 0 14px 14px; padding: 24px">
+<h3 class="lp-h" style="margin: 0 0 8px; font-size: 20px; color: #0f2a4f">Developers and platform teams</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3b4552">Call the API after each release to catch a configuration change that drops post-quantum support before your customers do.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- coverage -->
+<section id="coverage" style="background: #f6f8fb; border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2e6ac0">Coverage</p>
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 14px; font-size: 34px; line-height: 1.15; color: #0f2a4f">Clear about what a scan can tell you.</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.55; color: #5d6877">The score is a readiness indicator, not a compliance assessment. Every result states its own limits.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5d6877">For a full picture across your systems, pair it with <a href="https://pqcsecure.evoaiglobal.ai/">PQC Secure</a>, which assesses your whole cryptography inventory against the rules in <a href="https://pqcstandards.evoaiglobal.ai/">PQC Secure Standards</a>.</p>
+</div>
+<div style="flex: 1.4 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p style="margin: 0 0 12px; display: inline-block; font-size: 12px; font-weight: 700; color: #1a7f4b; background: #e3f4ea; padding: 3px 10px; border-radius: 999px">Checked</p>
+<p class="lp-h" style="margin: 0 0 10px; font-size: 19px; font-weight: 700; color: #0f2a4f">Public HTTPS endpoints</p>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #3b4552">
+<li>Websites and APIs on ports 443 and 8443</li>
+<li>Up to three addresses per hostname</li>
+<li>Hybrid and standalone ML-KEM key exchange</li>
+<li>TLS version, certificate, signature and cipher</li>
+</ul>
+</div>
+<div style="background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 22px">
+<p style="margin: 0 0 12px; display: inline-block; font-size: 12px; font-weight: 700; color: #9a5b00; background: #fdf1dc; padding: 3px 10px; border-radius: 999px">Not covered by a scan</p>
+<p class="lp-h" style="margin: 0 0 10px; font-size: 19px; font-weight: 700; color: #0f2a4f">Beyond the public edge</p>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.7; color: #3b4552">
+<li>Internal systems and private networks</li>
+<li>Other protocols, such as SSH or VPNs</li>
+<li>Hostnames you didn't enter</li>
+<li>Results from other locations (one vantage point)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- final call to action -->
+<section id="contact">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 40px">
+<div style="background: linear-gradient(140deg, #0f2a4f 0%, #1f4f8f 70%, #2e6ac0 100%); border-radius: 20px; padding: 56px 48px; color: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 class="lp-h lp-sec-title" style="margin: 0 0 12px; font-size: 38px; line-height: 1.12">Get your API key.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #dbe4f1; max-width: 560px">Tell us which sites you'd like to check and how you plan to use the scanner. We'll send you a key, or walk you through a scan of your own estate.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://evoaiglobal.ai/#contact" style="background: #ffffff; color: #0044d4; font-weight: 700; padding: 15px 28px; border-radius: 9px; text-decoration: none; font-size: 17px">Request an API key</a>
+<a href="https://evoaiglobal.ai/#demo" style="color: #ffffff; font-weight: 700; padding: 14px 27px; border-radius: 9px; text-decoration: none; font-size: 17px; border: 1px solid rgba(255,255,255,0.6)">Book a Demo</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<!-- footer -->
+<footer style="border-top: 1px solid #e3e7ec">
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 32px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; color: #5d6877">
+<div style="display: flex; align-items: center; gap: 14px">
+<a href="https://evoaiglobal.ai" aria-label="evoAI home" style="display: block; line-height: 0">
+<img src="https://evoaiglobal.ai/images/logo.png" alt="evoAI" style="height: 32px; width: auto; display: block">
+</a>
+<span>A product of <a href="https://evoaiglobal.ai" style="color: #3b4552; font-weight: 600; text-decoration: none">evoAI</a> · Evolve. Automate. Accelerate.</span>
+</div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px">
+<a href="https://pqcscan.evoaiglobal.ai/" style="color: #3b4552; text-decoration: none">Open scanner</a>
+<a href="https://evoaiglobal.ai/#demo" style="color: #3b4552; text-decoration: none">Book a Demo</a>
+<a href="https://evoaiglobal.ai/#contact" style="color: #3b4552; text-decoration: none">Contact us</a>
+<a href="https://pqcsecure.evoaiglobal.ai/" style="color: #3b4552; text-decoration: none">PQC Secure</a>
+<a href="https://pqcstandards.evoaiglobal.ai/" style="color: #3b4552; text-decoration: none">PQC Secure Standards</a>
+<a href="https://pqcscan.evoaiglobal.ai/help" style="color: #3b4552; text-decoration: none">How the score works</a>
+<a href="https://pqcscan.evoaiglobal.ai/acceptable-use" style="color: #3b4552; text-decoration: none">Acceptable use</a>
+<a href="https://status.evoaiglobal.ai" style="color: #3b4552; text-decoration: none">System status</a>
+<a href="https://evoaiglobal.ai/privacy-policy.html" style="color: #3b4552; text-decoration: none">Privacy Policy</a>
+<a href="https://evoaiglobal.ai/terms.html" style="color: #3b4552; text-decoration: none">Terms &amp; Conditions</a>
+</nav>
+<span>© 2026 evoAI</span>
+</div>
+<div class="lp-pad" style="max-width: 1200px; margin: 0 auto; padding: 0 40px 28px">
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid #eef1f4; font-size: 12.5px; line-height: 1.6; color: #6b7583">PQC Readiness Scanner gives an informational readiness indicator only. It is not a compliance assessment or security advice; verify results before acting on them. Only scan systems you own or are authorised to test. Standard and algorithm names (e.g. FIPS 203, ML-KEM, TLS) belong to their publishers, such as NIST and the IETF; evoAI is not affiliated with or endorsed by them.</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
