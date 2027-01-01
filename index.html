@@ -435,11 +435,13 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
   .dropdown-submenu::before{display:none}
   .nav-dropdown>a{width:100%;justify-content:space-between}
   .nav-cta{display:block;text-align:center;margin-right:0!important}
+  .nav-links.open{align-items:stretch}
 }
 @media(max-width:640px){
   section{padding:4rem 5%}
   .services-grid{grid-template-columns:1fr}
   .cases-grid{grid-template-columns:1fr}
+  .case-metrics{flex-wrap:wrap;gap:0.9rem 1.25rem}
   .form-row{grid-template-columns:1fr}
   .about-stats{grid-template-columns:1fr 1fr}
   .footer-top,.footer-bottom{flex-direction:column;text-align:center}
@@ -459,6 +461,9 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
 }
 @media(max-width:900px){
   .cases-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .cases-grid{grid-template-columns:1fr}  /* one column on phones (the rule above would otherwise keep two) */
 }
 </style>
 </head>
@@ -485,12 +490,13 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
       </a>
       <ul class="dropdown-menu">
         <li class="dropdown-has-sub">
-          <button type="button" class="dropdown-sub-toggle" aria-haspopup="true" aria-expanded="false"><span class="dropdown-dot dot-blue"></span>PQC Readiness Suit
+          <button type="button" class="dropdown-sub-toggle" aria-haspopup="true" aria-expanded="false"><span class="dropdown-dot dot-blue"></span>PQC Readiness Suite
             <svg class="dropdown-sub-arrow" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3.5 2L6.5 5L3.5 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <ul class="dropdown-submenu">
 		    <li><a href="pqcsecure/index.html" target="_blank" rel="noopener"><span class="dropdown-dot dot-blue"></span>PQC Secure</a></li>
-            <li><a href="pqcstandards/index.html" target="_blank" rel="noopener"><span class="dropdown-dot dot-blue"></span>PQC Standards Manager</a></li>
+            <li><a href="pqcstandards/index.html" target="_blank" rel="noopener"><span class="dropdown-dot dot-blue"></span>PQC Secure Standards</a></li>
+            <li><a href="pqcscanner/index.html" target="_blank" rel="noopener"><span class="dropdown-dot dot-blue"></span>PQC Readiness Scanner</a></li>
           </ul>
         </li>
         <li><a href="https://desk.evoaiglobal.ai" target="_blank" rel="noopener noreferrer"><span class="dropdown-dot dot-green"></span>evoAiDesk</a></li>
@@ -1065,7 +1071,7 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
                 <option value="">Select a focus area...</option>
                 <option>AI Strategy &amp; Consulting</option>				
                 <option>Intelligent Automation</option>
-				<option>PQC Readiness Suit Demo</option>
+				<option>PQC Readiness Suite Demo</option>
                 <option>evoAIDesk Product Demo</option>
                 <option>RAG &amp; Knowledge Retrieval</option>
                 <option>Predictive Analytics</option>
