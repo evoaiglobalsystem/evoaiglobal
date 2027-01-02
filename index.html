@@ -1111,6 +1111,7 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
             <option value="">Select a service...</option>
             <option>AI Strategy &amp; Consulting</option>
 			<option>Post Quantum Cryptography Readiness Assessment</option>
+            <option value="PQC Readiness Scanner - Request API Key">PQC Readiness Scanner – Request API Key</option>
             <option>Intelligent Automation</option>
             <option>Predictive Analytics</option>
             <option>General Enquiry</option>
@@ -1377,6 +1378,14 @@ document.querySelectorAll('.dropdown-sub-toggle').forEach(function(btn){
     btn.setAttribute('aria-expanded',open?'true':'false');
   });
 });
+</script>
+<script>
+// Arriving from the PQC Readiness Scanner page (?service=scanner) pre-selects its API key request
+(function(){
+  if(new URLSearchParams(location.search).get('service')!=='scanner') return;
+  var sel=document.getElementById('service');
+  if(sel) sel.value='PQC Readiness Scanner - Request API Key';
+})();
 </script>
 <script>
 function handleSubmit(e){
