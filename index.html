@@ -39,7 +39,7 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Organization",
+ "@type": "Organization", "@id": "https://evoaiglobal.ai/#organization",
  "name": "evoAI",
  "url": "https://evoaiglobal.ai/",
  "logo": "https://evoaiglobal.ai/images/logo.png",
@@ -99,6 +99,61 @@
   "AI Consulting",
   "AI Automation",
   "Predictive Analytics"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "evoAI PQC Readiness Suite",
+ "description": "evoAI's post-quantum cryptography products: a quick website check, a full inventory assessment, and the reviewed standards behind them.",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "SoftwareApplication",
+    "name": "PQC Readiness Scanner",
+    "url": "https://evoaiglobal.ai/pqcscanner/",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Web",
+    "description": "Quick check of public websites and APIs for post-quantum readiness: ML-KEM key exchange, TLS version, certificate and cipher, with a readiness score and next steps. Used on its own.",
+    "publisher": {
+     "@id": "https://evoaiglobal.ai/#organization"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "SoftwareApplication",
+    "name": "PQC Secure",
+    "url": "https://evoaiglobal.ai/pqcsecure/",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Web",
+    "description": "Full assessment of an organisation's cryptography inventory against NIST, NSA CNSA 2.0 and IETF rules, with risk scores, a prioritised migration plan and evidence-backed reports. Uses the rules from PQC Secure Standards.",
+    "publisher": {
+     "@id": "https://evoaiglobal.ai/#organization"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "SoftwareApplication",
+    "name": "PQC Secure Standards",
+    "url": "https://evoaiglobal.ai/pqcstandards/",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Web",
+    "description": "Reviewed, versioned post-quantum cryptography rules with deadlines and replacements, available through an API. The rule source behind PQC Secure, also usable by other assessment tools.",
+    "publisher": {
+     "@id": "https://evoaiglobal.ai/#organization"
+    }
+   }
+  }
  ]
 }
 </script>
