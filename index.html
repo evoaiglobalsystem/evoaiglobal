@@ -574,7 +574,7 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:2.5rem
       </a>
       <ul class="dropdown-menu">
         <li class="dropdown-has-sub">
-          <button type="button" class="dropdown-sub-toggle" aria-haspopup="true" aria-expanded="false"><span class="dropdown-dot dot-blue"></span>PQC Readiness Suite
+          <button type="button" class="dropdown-sub-toggle" aria-haspopup="true" aria-expanded="false" data-section="pqc" title="See how the three products fit together"><span class="dropdown-dot dot-blue"></span>PQC Readiness Suite
             <svg class="dropdown-sub-arrow" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3.5 2L6.5 5L3.5 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <ul class="dropdown-submenu">
@@ -1357,11 +1357,22 @@ document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el)});
 </script>
 
 <script>
-// Products > evoAI PQC Secure: tap or click opens its submenu (hover works too)
+// Products > PQC Readiness Suite: pointing opens its submenu; clicking goes to the suite section.
+// Touch screens wider than the phone menu: first tap opens the submenu, second tap goes to the section.
 document.querySelectorAll('.dropdown-sub-toggle').forEach(function(btn){
   btn.addEventListener('click',function(e){
     e.stopPropagation();
-    var li=btn.parentElement, open=!li.classList.contains('open');
+    var li=btn.parentElement, id=btn.getAttribute('data-section'), target=id&&document.getElementById(id);
+    var phone=window.matchMedia('(max-width:860px)').matches, mouse=window.matchMedia('(hover:hover)').matches;
+    if(target&&(phone||mouse||li.classList.contains('open'))){
+      document.querySelectorAll('.nav-dropdown.open,.dropdown-has-sub.open').forEach(function(d){d.classList.remove('open');});
+      var nav=document.querySelector('.nav-links'); if(nav) nav.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      target.scrollIntoView({behavior:'smooth'});
+      if(history.replaceState) history.replaceState(null,'','#'+id);
+      return;
+    }
+    var open=!li.classList.contains('open');
     li.classList.toggle('open',open);
     btn.setAttribute('aria-expanded',open?'true':'false');
   });
